@@ -1,0 +1,11 @@
+City,Country,Region,Urban_Housing_Index,Suburban_Housing_Index,Transport_Cost_Percent,Walkability_Score,Car_Ownership_Rate
+Amsterdam,Netherlands,Europe,85,95,10.2,88,0.45
+Barcelona,Spain,Europe,78,92,11.8,82,0.52
+Copenhagen,Denmark,Europe,92,105,9.5,90,0.38
+Paris,France,Europe,100,118,12.1,85,0.41
+Vienna,Austria,Europe,75,88,10.8,84,0.47
+New York,United States,North America,180,120,14.2,78,0.55
+San Francisco,United States,North America,250,100,16.5,82,0.68
+Seattle,United States,North America,165,95,17.8,75,0.72
+Chicago,United States,North America,140,85,18.2,68,0.78
+Boston,United States,North America,175,110,15.9,72,0.65

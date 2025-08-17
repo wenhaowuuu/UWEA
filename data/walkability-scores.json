@@ -1,0 +1,20 @@
+{
+  "methodology": "Walk Score algorithm + European Walkability Index",
+  "last_updated": "2024-08-15",
+  "cities": {
+    "european": {
+      "amsterdam": {"walk_score": 88, "bike_score": 95, "transit_score": 92},
+      "copenhagen": {"walk_score": 90, "bike_score": 98, "transit_score": 88},
+      "paris": {"walk_score": 85, "bike_score": 72, "transit_score": 95},
+      "barcelona": {"walk_score": 82, "bike_score": 78, "transit_score": 87},
+      "vienna": {"walk_score": 84, "bike_score": 82, "transit_score": 91}
+    },
+    "american": {
+      "new_york": {"walk_score": 78, "bike_score": 65, "transit_score": 85},
+      "san_francisco": {"walk_score": 82, "bike_score": 75, "transit_score": 78},
+      "seattle": {"walk_score": 75, "bike_score": 68, "transit_score": 65},
+      "chicago": {"walk_score": 68, "bike_score": 55, "transit_score": 72},
+      "boston": {"walk_score": 72, "bike_score": 62, "transit_score": 68}
+    }
+  }
+}

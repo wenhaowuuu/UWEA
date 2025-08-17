@@ -1,0 +1,11 @@
+City,Country,Monthly_Transit_Pass_USD,Avg_Car_Cost_Monthly_USD,Bike_Infrastructure_Score,Parking_Cost_Monthly_USD
+Amsterdam,Netherlands,110,420,95,180
+Copenhagen,Denmark,85,380,98,220
+Paris,France,95,450,72,280
+Barcelona,Spain,60,350,78,120
+Vienna,Austria,75,390,82,150
+New York,USA,130,580,65,350
+San Francisco,USA,90,620,75,400
+Seattle,USA,120,550,68,250
+Chicago,USA,110,520,55,200
+Boston,USA,90,570,62,300
